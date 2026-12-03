@@ -7,10 +7,10 @@
   "mkt": "TW",
   "name": "元大台灣50",
   "open": 97.1,
-  "prevClose": 97.9,
+  "prevClose": 97.3,
   "src": "Yahoo .TW",
   "sym": "0050",
-  "updatedAt": "2026-12-03T15:31:22+08:00",
+  "updatedAt": "2026-12-03T18:19:46+08:00",
   "volume": 93860119
  },
  "TW-006208": {
@@ -21,10 +21,10 @@
   "mkt": "TW",
   "name": "富邦台50",
   "open": 219.25,
-  "prevClose": 220.3,
+  "prevClose": 219.5,
   "src": "Yahoo .TW",
   "sym": "006208",
-  "updatedAt": "2026-12-03T15:31:22+08:00",
+  "updatedAt": "2026-12-03T18:19:46+08:00",
   "volume": 3012226
  },
  "TW-00713": {
@@ -35,10 +35,10 @@
   "mkt": "TW",
   "name": "元大台灣高息低波",
   "open": 59.75,
-  "prevClose": 60.05,
+  "prevClose": 59.7,
   "src": "Yahoo .TW",
   "sym": "00713",
-  "updatedAt": "2026-12-03T15:31:22+08:00",
+  "updatedAt": "2026-12-03T18:19:46+08:00",
   "volume": 2701728
  },
  "TW-00878": {
@@ -49,10 +49,10 @@
   "mkt": "TW",
   "name": "國泰永續高股息",
   "open": 29.51,
-  "prevClose": 29.97,
+  "prevClose": 29.54,
   "src": "Yahoo .TW",
   "sym": "00878",
-  "updatedAt": "2026-12-03T15:31:22+08:00",
+  "updatedAt": "2026-12-03T18:19:46+08:00",
   "volume": 30631661
  },
  "TW-00919": {
@@ -63,10 +63,10 @@
   "mkt": "TW",
   "name": "群益台灣精選高息",
   "open": 28.53,
-  "prevClose": 28.93,
+  "prevClose": 28.63,
   "src": "Yahoo .TW",
   "sym": "00919",
-  "updatedAt": "2026-12-03T15:31:22+08:00",
+  "updatedAt": "2026-12-03T18:19:46+08:00",
   "volume": 139146736
  },
  "TW-00923": {
@@ -77,10 +77,10 @@
   "mkt": "TW",
   "name": "群益台ESG低碳50",
   "open": 34.94,
-  "prevClose": 35.45,
+  "prevClose": 35.03,
   "src": "Yahoo .TW",
   "sym": "00923",
-  "updatedAt": "2026-12-03T15:31:22+08:00",
+  "updatedAt": "2026-12-03T18:19:46+08:00",
   "volume": 2854567
  },
  "TW-00927": {
@@ -91,10 +91,10 @@
   "mkt": "TW",
   "name": "群益半導體收益",
   "open": 29.84,
-  "prevClose": 30.52,
+  "prevClose": 29.84,
   "src": "Yahoo .TW",
   "sym": "00927",
-  "updatedAt": "2026-12-03T15:31:22+08:00",
+  "updatedAt": "2026-12-03T18:19:46+08:00",
   "volume": 11446007
  },
  "TW-00949": {
@@ -105,10 +105,10 @@
   "mkt": "TW",
   "name": "復華日本龍頭",
   "open": 19.62,
-  "prevClose": 19.46,
+  "prevClose": 19.55,
   "src": "Yahoo .TW",
   "sym": "00949",
-  "updatedAt": "2026-12-03T15:31:22+08:00",
+  "updatedAt": "2026-12-03T18:19:46+08:00",
   "volume": 501383
  },
  "TW-1215": {
@@ -122,7 +122,7 @@
   "prevClose": 102.0,
   "src": "Yahoo .TW",
   "sym": "1215",
-  "updatedAt": "2026-12-03T15:31:22+08:00",
+  "updatedAt": "2026-12-03T18:19:46+08:00",
   "volume": 215858
  },
  "TW-1802": {
@@ -136,7 +136,7 @@
   "prevClose": 66.1,
   "src": "Yahoo .TW",
   "sym": "1802",
-  "updatedAt": "2026-12-03T15:31:22+08:00",
+  "updatedAt": "2026-12-03T18:19:46+08:00",
   "volume": 248732866
  },
  "TW-1815": {
@@ -150,7 +150,7 @@
   "prevClose": 120.5,
   "src": "Yahoo .TWO",
   "sym": "1815",
-  "updatedAt": "2026-12-03T15:31:22+08:00",
+  "updatedAt": "2026-12-03T18:19:46+08:00",
   "volume": 95276815
  },
  "TW-2328": {
@@ -164,7 +164,7 @@
   "prevClose": 39.7,
   "src": "Yahoo .TW",
   "sym": "2328",
-  "updatedAt": "2026-12-03T15:31:22+08:00",
+  "updatedAt": "2026-12-03T18:19:46+08:00",
   "volume": 4301595
  },
  "TW-2330": {
@@ -178,7 +178,7 @@
   "prevClose": 2310.0,
   "src": "Yahoo .TW",
   "sym": "2330",
-  "updatedAt": "2026-12-03T15:31:22+08:00",
+  "updatedAt": "2026-12-03T18:19:46+08:00",
   "volume": 24796753
  },
  "TW-2368": {
@@ -192,7 +192,7 @@
   "prevClose": 921.0,
   "src": "Yahoo .TW",
   "sym": "2368",
-  "updatedAt": "2026-12-03T15:31:22+08:00",
+  "updatedAt": "2026-12-03T18:19:46+08:00",
   "volume": 12863017
  },
  "TW-2454": {
@@ -206,7 +206,7 @@
   "prevClose": 3925.0,
   "src": "Yahoo .TW",
   "sym": "2454",
-  "updatedAt": "2026-12-03T15:31:22+08:00",
+  "updatedAt": "2026-12-03T18:19:46+08:00",
   "volume": 8879066
  },
  "TW-2634": {
@@ -220,13 +220,13 @@
   "prevClose": 48.1,
   "src": "Yahoo .TW",
   "sym": "2634",
-  "updatedAt": "2026-12-03T15:31:22+08:00",
+  "updatedAt": "2026-12-03T18:19:46+08:00",
   "volume": 3301775
  },
  "TW-3105": {
   "close": 612.0,
   "date": "2026-12-03",
-  "high": 611.0,
+  "high": 612.0,
   "low": 566.0,
   "mkt": "TW",
   "name": "穩懋",
@@ -234,7 +234,7 @@
   "prevClose": 564.0,
   "src": "Yahoo .TWO",
   "sym": "3105",
-  "updatedAt": "2026-12-03T15:31:22+08:00",
+  "updatedAt": "2026-12-03T18:19:46+08:00",
   "volume": 54441716
  },
  "TW-3260": {
@@ -248,7 +248,7 @@
   "prevClose": 273.5,
   "src": "Yahoo .TWO",
   "sym": "3260",
-  "updatedAt": "2026-12-03T15:31:22+08:00",
+  "updatedAt": "2026-12-03T18:19:46+08:00",
   "volume": 3001750
  },
  "TW-3491": {
@@ -262,7 +262,7 @@
   "prevClose": 1635.0,
   "src": "Yahoo .TWO",
   "sym": "3491",
-  "updatedAt": "2026-12-03T15:31:22+08:00",
+  "updatedAt": "2026-12-03T18:19:46+08:00",
   "volume": 4202996
  },
  "TW-3711": {
@@ -276,7 +276,7 @@
   "prevClose": 564.0,
   "src": "Yahoo .TW",
   "sym": "3711",
-  "updatedAt": "2026-12-03T15:31:22+08:00",
+  "updatedAt": "2026-12-03T18:19:46+08:00",
   "volume": 15908012
  },
  "TW-6166": {
@@ -290,7 +290,7 @@
   "prevClose": 91.1,
   "src": "Yahoo .TW",
   "sym": "6166",
-  "updatedAt": "2026-12-03T15:31:22+08:00",
+  "updatedAt": "2026-12-03T18:19:46+08:00",
   "volume": 1037196
  },
  "TW-6285": {
@@ -304,7 +304,7 @@
   "prevClose": 208.5,
   "src": "Yahoo .TW",
   "sym": "6285",
-  "updatedAt": "2026-12-03T15:31:22+08:00",
+  "updatedAt": "2026-12-03T18:19:46+08:00",
   "volume": 15440361
  },
  "TW-6515": {
@@ -318,7 +318,7 @@
   "prevClose": 3645.0,
   "src": "Yahoo .TW",
   "sym": "6515",
-  "updatedAt": "2026-12-03T15:31:22+08:00",
+  "updatedAt": "2026-12-03T18:19:46+08:00",
   "volume": 613216
  },
  "TW-6664": {
@@ -332,7 +332,7 @@
   "prevClose": 285.5,
   "src": "Yahoo .TWO",
   "sym": "6664",
-  "updatedAt": "2026-12-03T15:31:22+08:00",
+  "updatedAt": "2026-12-03T18:19:46+08:00",
   "volume": 278241
  },
  "TW-8033": {
@@ -346,7 +346,7 @@
   "prevClose": 115.0,
   "src": "Yahoo .TW",
   "sym": "8033",
-  "updatedAt": "2026-12-03T15:31:22+08:00",
+  "updatedAt": "2026-12-03T18:19:46+08:00",
   "volume": 1329498
  },
  "TW-9904": {
@@ -360,7 +360,7 @@
   "prevClose": 24.9,
   "src": "Yahoo .TW",
   "sym": "9904",
-  "updatedAt": "2026-12-03T15:31:22+08:00",
+  "updatedAt": "2026-12-03T18:19:46+08:00",
   "volume": 5439816
  },
  "TW-9910": {
@@ -374,7 +374,7 @@
   "prevClose": 56.0,
   "src": "Yahoo .TW",
   "sym": "9910",
-  "updatedAt": "2026-12-03T15:31:22+08:00",
+  "updatedAt": "2026-12-03T18:19:46+08:00",
   "volume": 5835899
  },
  "US-AAPL": {
@@ -388,7 +388,7 @@
   "prevClose": 351.19,
   "src": "Yahoo",
   "sym": "AAPL",
-  "updatedAt": "2026-12-03T15:31:22+08:00",
+  "updatedAt": "2026-12-03T18:19:46+08:00",
   "volume": 30759200
  },
  "US-ABBV": {
@@ -402,7 +402,7 @@
   "prevClose": 284.83,
   "src": "Yahoo",
   "sym": "ABBV",
-  "updatedAt": "2026-12-03T15:31:22+08:00",
+  "updatedAt": "2026-12-03T18:19:46+08:00",
   "volume": 4479600
  },
  "US-AMD": {
@@ -416,7 +416,7 @@
   "prevClose": 463.7,
   "src": "Yahoo",
   "sym": "AMD",
-  "updatedAt": "2026-12-03T15:31:22+08:00",
+  "updatedAt": "2026-12-03T18:19:46+08:00",
   "volume": 23006200
  },
  "US-AVGO": {
@@ -430,7 +430,7 @@
   "prevClose": 341.86,
   "src": "Yahoo",
   "sym": "AVGO",
-  "updatedAt": "2026-12-03T15:31:22+08:00",
+  "updatedAt": "2026-12-03T18:19:46+08:00",
   "volume": 17565100
  },
  "US-AXP": {
@@ -444,7 +444,7 @@
   "prevClose": 314.51,
   "src": "Yahoo",
   "sym": "AXP",
-  "updatedAt": "2026-12-03T15:31:22+08:00",
+  "updatedAt": "2026-12-03T18:19:46+08:00",
   "volume": 2327700
  },
  "US-BA": {
@@ -458,7 +458,7 @@
   "prevClose": 173.57,
   "src": "Yahoo",
   "sym": "BA",
-  "updatedAt": "2026-12-03T15:31:22+08:00",
+  "updatedAt": "2026-12-03T18:19:46+08:00",
   "volume": 5334900
  },
  "US-BAC": {
@@ -472,7 +472,7 @@
   "prevClose": 48.7,
   "src": "Yahoo",
   "sym": "BAC",
-  "updatedAt": "2026-12-03T15:31:22+08:00",
+  "updatedAt": "2026-12-03T18:19:46+08:00",
   "volume": 34701800
  },
  "US-BTI": {
@@ -486,7 +486,7 @@
   "prevClose": 59.72,
   "src": "Yahoo",
   "sym": "BTI",
-  "updatedAt": "2026-12-03T15:31:22+08:00",
+  "updatedAt": "2026-12-03T18:19:46+08:00",
   "volume": 3017700
  },
  "US-CBRE": {
@@ -500,7 +500,7 @@
   "prevClose": 136.49,
   "src": "Yahoo",
   "sym": "CBRE",
-  "updatedAt": "2026-12-03T15:31:22+08:00",
+  "updatedAt": "2026-12-03T18:19:46+08:00",
   "volume": 1613500
  },
  "US-COST": {
@@ -514,7 +514,7 @@
   "prevClose": 1077.0601,
   "src": "Yahoo",
   "sym": "COST",
-  "updatedAt": "2026-12-03T15:31:22+08:00",
+  "updatedAt": "2026-12-03T18:19:46+08:00",
   "volume": 2325000
  },
  "US-GLW": {
@@ -528,7 +528,7 @@
   "prevClose": 118.17,
   "src": "Yahoo",
   "sym": "GLW",
-  "updatedAt": "2026-12-03T15:31:22+08:00",
+  "updatedAt": "2026-12-03T18:19:46+08:00",
   "volume": 5498400
  },
  "US-GOOGL": {
@@ -542,7 +542,7 @@
   "prevClose": 299.98,
   "src": "Yahoo",
   "sym": "GOOGL",
-  "updatedAt": "2026-12-03T15:31:22+08:00",
+  "updatedAt": "2026-12-03T18:19:46+08:00",
   "volume": 35659500
  },
  "US-INTC": {
@@ -556,7 +556,7 @@
   "prevClose": 62.54,
   "src": "Yahoo",
   "sym": "INTC",
-  "updatedAt": "2026-12-03T15:31:22+08:00",
+  "updatedAt": "2026-12-03T18:19:46+08:00",
   "volume": 92497000
  },
  "US-MMM": {
@@ -570,7 +570,7 @@
   "prevClose": 190.81,
   "src": "Yahoo",
   "sym": "MMM",
-  "updatedAt": "2026-12-03T15:31:22+08:00",
+  "updatedAt": "2026-12-03T18:19:46+08:00",
   "volume": 2826800
  },
  "US-MO": {
@@ -584,7 +584,7 @@
   "prevClose": 75.64,
   "src": "Yahoo",
   "sym": "MO",
-  "updatedAt": "2026-12-03T15:31:22+08:00",
+  "updatedAt": "2026-12-03T18:19:46+08:00",
   "volume": 6248000
  },
  "US-NMRA": {
@@ -598,7 +598,7 @@
   "prevClose": 0.388,
   "src": "Yahoo",
   "sym": "NMRA",
-  "updatedAt": "2026-12-03T15:31:22+08:00",
+  "updatedAt": "2026-12-03T18:19:46+08:00",
   "volume": 1598600
  },
  "US-NVDA": {
@@ -612,7 +612,7 @@
   "prevClose": 156.67,
   "src": "Yahoo",
   "sym": "NVDA",
-  "updatedAt": "2026-12-03T15:31:22+08:00",
+  "updatedAt": "2026-12-03T18:19:46+08:00",
   "volume": 204356000
  },
  "US-ONDS": {
@@ -626,7 +626,7 @@
   "prevClose": 4.31,
   "src": "Yahoo",
   "sym": "ONDS",
-  "updatedAt": "2026-12-03T15:31:22+08:00",
+  "updatedAt": "2026-12-03T18:19:46+08:00",
   "volume": 29845000
  },
  "US-PFE": {
@@ -640,7 +640,7 @@
   "prevClose": 28.27,
   "src": "Yahoo",
   "sym": "PFE",
-  "updatedAt": "2026-12-03T15:31:22+08:00",
+  "updatedAt": "2026-12-03T18:19:46+08:00",
   "volume": 23307000
  },
  "US-QQQ": {
@@ -654,7 +654,7 @@
   "prevClose": 670.01,
   "src": "Yahoo",
   "sym": "QQQ",
-  "updatedAt": "2026-12-03T15:31:22+08:00",
+  "updatedAt": "2026-12-03T18:19:46+08:00",
   "volume": 37118600
  },
  "US-QQQM": {
@@ -668,7 +668,7 @@
   "prevClose": 275.85,
   "src": "Yahoo",
   "sym": "QQQM",
-  "updatedAt": "2026-12-03T15:31:22+08:00",
+  "updatedAt": "2026-12-03T18:19:46+08:00",
   "volume": 3546100
  },
  "US-RCAT": {
@@ -682,7 +682,7 @@
   "prevClose": 2.52,
   "src": "Yahoo",
   "sym": "RCAT",
-  "updatedAt": "2026-12-03T15:31:22+08:00",
+  "updatedAt": "2026-12-03T18:19:46+08:00",
   "volume": 7176900
  },
  "US-RTX": {
@@ -696,7 +696,7 @@
   "prevClose": 200.21,
   "src": "Yahoo",
   "sym": "RTX",
-  "updatedAt": "2026-12-03T15:31:22+08:00",
+  "updatedAt": "2026-12-03T18:19:46+08:00",
   "volume": 3731400
  },
  "US-WFC": {
@@ -710,7 +710,7 @@
   "prevClose": 81.49,
   "src": "Yahoo",
   "sym": "WFC",
-  "updatedAt": "2026-12-03T15:31:22+08:00",
+  "updatedAt": "2026-12-03T18:19:46+08:00",
   "volume": 12793600
  },
  "US-WM": {
@@ -724,7 +724,7 @@
   "prevClose": 242.16,
   "src": "Yahoo",
   "sym": "WM",
-  "updatedAt": "2026-12-03T15:31:22+08:00",
+  "updatedAt": "2026-12-03T18:19:46+08:00",
   "volume": 1824900
  }
 }
