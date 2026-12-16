@@ -1,132 +1,132 @@
 {
  "TW-0050": {
-  "close": 85.65,
+  "close": 86.5,
   "date": "2026-12-16",
-  "high": 86.0,
+  "high": 86.5,
   "low": 82.05,
   "mkt": "TW",
   "name": "元大台灣50",
   "open": 84.1,
-  "prevClose": 87.05,
+  "prevClose": 85.0,
   "src": "Yahoo .TW",
   "sym": "0050",
-  "updatedAt": "2026-12-16T11:46:32+08:00",
-  "volume": 207997734
+  "updatedAt": "2026-12-16T17:51:45+08:00",
+  "volume": 278756924
  },
  "TW-006208": {
-  "close": 193.0,
+  "close": 194.25,
   "date": "2026-12-16",
-  "high": 193.7,
+  "high": 194.7,
   "low": 184.7,
   "mkt": "TW",
   "name": "富邦台50",
   "open": 189.0,
-  "prevClose": 195.95,
+  "prevClose": 191.4,
   "src": "Yahoo .TW",
   "sym": "006208",
-  "updatedAt": "2026-12-16T11:46:32+08:00",
-  "volume": 8554812
+  "updatedAt": "2026-12-16T17:51:45+08:00",
+  "volume": 10603849
  },
  "TW-00713": {
-  "close": 58.15,
+  "close": 58.6,
   "date": "2026-12-16",
-  "high": 58.25,
+  "high": 58.65,
   "low": 57.5,
   "mkt": "TW",
   "name": "元大台灣高息低波",
   "open": 58.25,
-  "prevClose": 59.25,
+  "prevClose": 58.45,
   "src": "Yahoo .TW",
   "sym": "00713",
-  "updatedAt": "2026-12-16T11:46:32+08:00",
-  "volume": 3579205
+  "updatedAt": "2026-12-16T17:51:45+08:00",
+  "volume": 5238417
  },
  "TW-00878": {
-  "close": 26.93,
+  "close": 27.23,
   "date": "2026-12-16",
-  "high": 27.04,
+  "high": 27.34,
   "low": 25.9,
   "mkt": "TW",
   "name": "國泰永續高股息",
   "open": 26.6,
-  "prevClose": 27.47,
+  "prevClose": 26.79,
   "src": "Yahoo .TW",
   "sym": "00878",
-  "updatedAt": "2026-12-16T11:46:32+08:00",
-  "volume": 54961916
+  "updatedAt": "2026-12-16T17:51:45+08:00",
+  "volume": 77348650
  },
  "TW-00919": {
-  "close": 24.56,
+  "close": 24.82,
   "date": "2026-12-16",
-  "high": 24.63,
+  "high": 24.92,
   "low": 23.63,
   "mkt": "TW",
   "name": "群益台灣精選高息",
   "open": 24.5,
-  "prevClose": 26.5,
+  "prevClose": 25.96,
   "src": "Yahoo .TW",
   "sym": "00919",
-  "updatedAt": "2026-12-16T11:46:32+08:00",
-  "volume": 183241319
+  "updatedAt": "2026-12-16T17:51:45+08:00",
+  "volume": 228482866
  },
  "TW-00923": {
-  "close": 30.9,
+  "close": 31.16,
   "date": "2026-12-16",
-  "high": 31.03,
+  "high": 31.26,
   "low": 29.37,
   "mkt": "TW",
   "name": "群益台ESG低碳50",
   "open": 30.01,
-  "prevClose": 31.25,
+  "prevClose": 30.46,
   "src": "Yahoo .TW",
   "sym": "00923",
-  "updatedAt": "2026-12-16T11:46:32+08:00",
-  "volume": 4901641
+  "updatedAt": "2026-12-16T17:51:45+08:00",
+  "volume": 9838557
  },
  "TW-00927": {
-  "close": 27.12,
+  "close": 27.45,
   "date": "2026-12-16",
-  "high": 27.28,
+  "high": 27.53,
   "low": 25.26,
   "mkt": "TW",
   "name": "群益半導體收益",
   "open": 25.97,
-  "prevClose": 27.02,
+  "prevClose": 26.3,
   "src": "Yahoo .TW",
   "sym": "00927",
-  "updatedAt": "2026-12-16T11:46:32+08:00",
-  "volume": 13705437
+  "updatedAt": "2026-12-16T17:51:45+08:00",
+  "volume": 18818749
  },
  "TW-00949": {
-  "close": 18.87,
+  "close": 18.77,
   "date": "2026-12-16",
   "high": 18.87,
   "low": 18.64,
   "mkt": "TW",
   "name": "復華日本龍頭",
   "open": 18.77,
-  "prevClose": 19.11,
+  "prevClose": 19.08,
   "src": "Yahoo .TW",
   "sym": "00949",
-  "updatedAt": "2026-12-16T11:46:32+08:00",
-  "volume": 1382860
+  "updatedAt": "2026-12-16T17:51:45+08:00",
+  "volume": 2257551
  },
  "TW-1215": {
-  "close": 104.5,
+  "close": 103.0,
   "date": "2026-12-16",
   "high": 106.0,
-  "low": 104.0,
+  "low": 103.0,
   "mkt": "TW",
   "name": "卜蜂",
   "open": 106.0,
   "prevClose": 106.0,
   "src": "Yahoo .TW",
   "sym": "1215",
-  "updatedAt": "2026-12-16T11:46:32+08:00",
-  "volume": 496504
+  "updatedAt": "2026-12-16T17:51:45+08:00",
+  "volume": 1013833
  },
  "TW-1802": {
-  "close": 54.8,
+  "close": 53.3,
   "date": "2026-12-16",
   "high": 56.0,
   "low": 48.7,
@@ -136,11 +136,11 @@
   "prevClose": 54.1,
   "src": "Yahoo .TW",
   "sym": "1802",
-  "updatedAt": "2026-12-16T11:46:32+08:00",
-  "volume": 148808571
+  "updatedAt": "2026-12-16T17:51:45+08:00",
+  "volume": 194651985
  },
  "TW-1815": {
-  "close": 97.7,
+  "close": 97.0,
   "date": "2026-12-16",
   "high": 100.5,
   "low": 88.7,
@@ -150,13 +150,13 @@
   "prevClose": 98.5,
   "src": "Yahoo .TWO",
   "sym": "1815",
-  "updatedAt": "2026-12-16T11:46:32+08:00",
-  "volume": 41272070
+  "updatedAt": "2026-12-16T17:51:45+08:00",
+  "volume": 57757117
  },
  "TW-2328": {
-  "close": 39.35,
+  "close": 40.2,
   "date": "2026-12-16",
-  "high": 39.95,
+  "high": 40.35,
   "low": 36.8,
   "mkt": "TW",
   "name": "廣宇",
@@ -164,11 +164,11 @@
   "prevClose": 39.8,
   "src": "Yahoo .TW",
   "sym": "2328",
-  "updatedAt": "2026-12-16T11:46:32+08:00",
-  "volume": 3831848
+  "updatedAt": "2026-12-16T17:51:45+08:00",
+  "volume": 5321920
  },
  "TW-2330": {
-  "close": 2015.0,
+  "close": 2020.0,
   "date": "2026-12-16",
   "high": 2025.0,
   "low": 1960.0,
@@ -178,13 +178,13 @@
   "prevClose": 2000.0,
   "src": "Yahoo .TW",
   "sym": "2330",
-  "updatedAt": "2026-12-16T11:46:32+08:00",
-  "volume": 22929763
+  "updatedAt": "2026-12-16T17:51:45+08:00",
+  "volume": 39453681
  },
  "TW-2368": {
-  "close": 640.0,
+  "close": 653.0,
   "date": "2026-12-16",
-  "high": 654.0,
+  "high": 662.0,
   "low": 566.0,
   "mkt": "TW",
   "name": "金像電",
@@ -192,13 +192,13 @@
   "prevClose": 623.0,
   "src": "Yahoo .TW",
   "sym": "2368",
-  "updatedAt": "2026-12-16T11:46:32+08:00",
-  "volume": 13214048
+  "updatedAt": "2026-12-16T17:51:45+08:00",
+  "volume": 17577573
  },
  "TW-2454": {
-  "close": 3500.0,
+  "close": 3510.0,
   "date": "2026-12-16",
-  "high": 3550.0,
+  "high": 3590.0,
   "low": 3165.0,
   "mkt": "TW",
   "name": "聯發科",
@@ -206,11 +206,11 @@
   "prevClose": 3355.0,
   "src": "Yahoo .TW",
   "sym": "2454",
-  "updatedAt": "2026-12-16T11:46:32+08:00",
-  "volume": 8842465
+  "updatedAt": "2026-12-16T17:51:45+08:00",
+  "volume": 13208473
  },
  "TW-2634": {
-  "close": 51.0,
+  "close": 51.9,
   "date": "2026-12-16",
   "high": 54.7,
   "low": 49.9,
@@ -220,13 +220,13 @@
   "prevClose": 52.3,
   "src": "Yahoo .TW",
   "sym": "2634",
-  "updatedAt": "2026-12-16T11:46:32+08:00",
-  "volume": 19674606
+  "updatedAt": "2026-12-16T17:51:45+08:00",
+  "volume": 25251667
  },
  "TW-3105": {
-  "close": 517.0,
+  "close": 532.0,
   "date": "2026-12-16",
-  "high": 532.0,
+  "high": 550.0,
   "low": 451.5,
   "mkt": "TW",
   "name": "穩懋",
@@ -234,13 +234,13 @@
   "prevClose": 501.0,
   "src": "Yahoo .TWO",
   "sym": "3105",
-  "updatedAt": "2026-12-16T11:46:32+08:00",
-  "volume": 35261007
+  "updatedAt": "2026-12-16T17:51:45+08:00",
+  "volume": 46824649
  },
  "TW-3260": {
-  "close": 289.0,
+  "close": 290.5,
   "date": "2026-12-16",
-  "high": 290.0,
+  "high": 290.5,
   "low": 257.0,
   "mkt": "TW",
   "name": "威剛",
@@ -248,13 +248,13 @@
   "prevClose": 264.5,
   "src": "Yahoo .TWO",
   "sym": "3260",
-  "updatedAt": "2026-12-16T11:46:32+08:00",
-  "volume": 18070163
+  "updatedAt": "2026-12-16T17:51:45+08:00",
+  "volume": 20706060
  },
  "TW-3491": {
-  "close": 1460.0,
+  "close": 1470.0,
   "date": "2026-12-16",
-  "high": 1500.0,
+  "high": 1515.0,
   "low": 1290.0,
   "mkt": "TW",
   "name": "昇達科",
@@ -262,13 +262,13 @@
   "prevClose": 1430.0,
   "src": "Yahoo .TWO",
   "sym": "3491",
-  "updatedAt": "2026-12-16T11:46:32+08:00",
-  "volume": 2192886
+  "updatedAt": "2026-12-16T17:51:45+08:00",
+  "volume": 3018118
  },
  "TW-3711": {
-  "close": 488.0,
+  "close": 492.0,
   "date": "2026-12-16",
-  "high": 496.5,
+  "high": 502.0,
   "low": 446.0,
   "mkt": "TW",
   "name": "日月光投控",
@@ -276,13 +276,13 @@
   "prevClose": 482.5,
   "src": "Yahoo .TW",
   "sym": "3711",
-  "updatedAt": "2026-12-16T11:46:32+08:00",
-  "volume": 18164871
+  "updatedAt": "2026-12-16T17:51:45+08:00",
+  "volume": 27250394
  },
  "TW-6166": {
-  "close": 103.0,
+  "close": 105.0,
   "date": "2026-12-16",
-  "high": 105.5,
+  "high": 106.0,
   "low": 96.3,
   "mkt": "TW",
   "name": "凌華",
@@ -290,13 +290,13 @@
   "prevClose": 102.5,
   "src": "Yahoo .TW",
   "sym": "6166",
-  "updatedAt": "2026-12-16T11:46:32+08:00",
-  "volume": 2437992
+  "updatedAt": "2026-12-16T17:51:45+08:00",
+  "volume": 3300317
  },
  "TW-6285": {
-  "close": 224.5,
+  "close": 232.5,
   "date": "2026-12-16",
-  "high": 230.0,
+  "high": 232.5,
   "low": 198.0,
   "mkt": "TW",
   "name": "啟碁",
@@ -304,11 +304,11 @@
   "prevClose": 211.5,
   "src": "Yahoo .TW",
   "sym": "6285",
-  "updatedAt": "2026-12-16T11:46:32+08:00",
-  "volume": 26839191
+  "updatedAt": "2026-12-16T17:51:45+08:00",
+  "volume": 33206010
  },
  "TW-6515": {
-  "close": 2990.0,
+  "close": 3040.0,
   "date": "2026-12-16",
   "high": 3090.0,
   "low": 2650.0,
@@ -318,13 +318,13 @@
   "prevClose": 2940.0,
   "src": "Yahoo .TW",
   "sym": "6515",
-  "updatedAt": "2026-12-16T11:46:32+08:00",
-  "volume": 673315
+  "updatedAt": "2026-12-16T17:51:45+08:00",
+  "volume": 834002
  },
  "TW-6664": {
-  "close": 242.0,
+  "close": 246.0,
   "date": "2026-12-16",
-  "high": 244.0,
+  "high": 251.5,
   "low": 221.5,
   "mkt": "TW",
   "name": "群翊",
@@ -332,25 +332,25 @@
   "prevClose": 235.5,
   "src": "Yahoo .TWO",
   "sym": "6664",
-  "updatedAt": "2026-12-16T11:46:32+08:00",
-  "volume": 148284
+  "updatedAt": "2026-12-16T17:51:45+08:00",
+  "volume": 231267
  },
  "TW-8033": {
-  "close": 125.5,
+  "close": 124.5,
   "date": "2026-12-16",
   "high": 140.0,
-  "low": 125.0,
+  "low": 124.5,
   "mkt": "TW",
   "name": "雷虎",
   "open": 139.0,
   "prevClose": 127.5,
   "src": "Yahoo .TW",
   "sym": "8033",
-  "updatedAt": "2026-12-16T11:46:32+08:00",
-  "volume": 22206153
+  "updatedAt": "2026-12-16T17:51:45+08:00",
+  "volume": 27798594
  },
  "TW-9904": {
-  "close": 24.0,
+  "close": 23.8,
   "date": "2026-12-16",
   "high": 24.2,
   "low": 23.65,
@@ -360,13 +360,13 @@
   "prevClose": 24.15,
   "src": "Yahoo .TW",
   "sym": "9904",
-  "updatedAt": "2026-12-16T11:46:32+08:00",
-  "volume": 6854509
+  "updatedAt": "2026-12-16T17:51:45+08:00",
+  "volume": 14807347
  },
  "TW-9910": {
-  "close": 53.9,
+  "close": 53.5,
   "date": "2026-12-16",
-  "high": 54.2,
+  "high": 54.4,
   "low": 52.7,
   "mkt": "TW",
   "name": "豐泰",
@@ -374,8 +374,8 @@
   "prevClose": 53.8,
   "src": "Yahoo .TW",
   "sym": "9910",
-  "updatedAt": "2026-12-16T11:46:32+08:00",
-  "volume": 539551
+  "updatedAt": "2026-12-16T17:51:45+08:00",
+  "volume": 1409404
  },
  "US-AAPL": {
   "close": 332.67,
@@ -388,7 +388,7 @@
   "prevClose": 338.65,
   "src": "Yahoo",
   "sym": "AAPL",
-  "updatedAt": "2026-12-16T11:46:32+08:00",
+  "updatedAt": "2026-12-16T17:51:45+08:00",
   "volume": 46795800
  },
  "US-ABBV": {
@@ -402,7 +402,7 @@
   "prevClose": 290.78,
   "src": "Yahoo",
   "sym": "ABBV",
-  "updatedAt": "2026-12-16T11:46:32+08:00",
+  "updatedAt": "2026-12-16T17:51:45+08:00",
   "volume": 7545300
  },
  "US-AMD": {
@@ -416,7 +416,7 @@
   "prevClose": 420.28,
   "src": "Yahoo",
   "sym": "AMD",
-  "updatedAt": "2026-12-16T11:46:32+08:00",
+  "updatedAt": "2026-12-16T17:51:45+08:00",
   "volume": 22595600
  },
  "US-AVGO": {
@@ -430,7 +430,7 @@
   "prevClose": 350.8,
   "src": "Yahoo",
   "sym": "AVGO",
-  "updatedAt": "2026-12-16T11:46:32+08:00",
+  "updatedAt": "2026-12-16T17:51:45+08:00",
   "volume": 36486300
  },
  "US-AXP": {
@@ -444,7 +444,7 @@
   "prevClose": 300.52,
   "src": "Yahoo",
   "sym": "AXP",
-  "updatedAt": "2026-12-16T11:46:32+08:00",
+  "updatedAt": "2026-12-16T17:51:45+08:00",
   "volume": 2869700
  },
  "US-BA": {
@@ -458,7 +458,7 @@
   "prevClose": 159.87,
   "src": "Yahoo",
   "sym": "BA",
-  "updatedAt": "2026-12-16T11:46:32+08:00",
+  "updatedAt": "2026-12-16T17:51:45+08:00",
   "volume": 18221400
  },
  "US-BAC": {
@@ -472,7 +472,7 @@
   "prevClose": 45.33,
   "src": "Yahoo",
   "sym": "BAC",
-  "updatedAt": "2026-12-16T11:46:32+08:00",
+  "updatedAt": "2026-12-16T17:51:45+08:00",
   "volume": 59562000
  },
  "US-BTI": {
@@ -486,7 +486,7 @@
   "prevClose": 57.57,
   "src": "Yahoo",
   "sym": "BTI",
-  "updatedAt": "2026-12-16T11:46:32+08:00",
+  "updatedAt": "2026-12-16T17:51:45+08:00",
   "volume": 2809600
  },
  "US-CBRE": {
@@ -500,7 +500,7 @@
   "prevClose": 135.02,
   "src": "Yahoo",
   "sym": "CBRE",
-  "updatedAt": "2026-12-16T11:46:32+08:00",
+  "updatedAt": "2026-12-16T17:51:45+08:00",
   "volume": 2142900
  },
  "US-COST": {
@@ -514,7 +514,7 @@
   "prevClose": 1048.88,
   "src": "Yahoo",
   "sym": "COST",
-  "updatedAt": "2026-12-16T11:46:32+08:00",
+  "updatedAt": "2026-12-16T17:51:45+08:00",
   "volume": 2876300
  },
  "US-GLW": {
@@ -528,7 +528,7 @@
   "prevClose": 101.88,
   "src": "Yahoo",
   "sym": "GLW",
-  "updatedAt": "2026-12-16T11:46:32+08:00",
+  "updatedAt": "2026-12-16T17:51:45+08:00",
   "volume": 6924700
  },
  "US-GOOGL": {
@@ -542,7 +542,7 @@
   "prevClose": 268.85,
   "src": "Yahoo",
   "sym": "GOOGL",
-  "updatedAt": "2026-12-16T11:46:32+08:00",
+  "updatedAt": "2026-12-16T17:51:45+08:00",
   "volume": 33529600
  },
  "US-INTC": {
@@ -556,7 +556,7 @@
   "prevClose": 54.65,
   "src": "Yahoo",
   "sym": "INTC",
-  "updatedAt": "2026-12-16T11:46:32+08:00",
+  "updatedAt": "2026-12-16T17:51:45+08:00",
   "volume": 88441400
  },
  "US-MMM": {
@@ -570,7 +570,7 @@
   "prevClose": 186.55,
   "src": "Yahoo",
   "sym": "MMM",
-  "updatedAt": "2026-12-16T11:46:32+08:00",
+  "updatedAt": "2026-12-16T17:51:45+08:00",
   "volume": 2995500
  },
  "US-MO": {
@@ -584,7 +584,7 @@
   "prevClose": 75.41,
   "src": "Yahoo",
   "sym": "MO",
-  "updatedAt": "2026-12-16T11:46:32+08:00",
+  "updatedAt": "2026-12-16T17:51:45+08:00",
   "volume": 9865900
  },
  "US-NMRA": {
@@ -598,7 +598,7 @@
   "prevClose": 0.245,
   "src": "Yahoo",
   "sym": "NMRA",
-  "updatedAt": "2026-12-16T11:46:32+08:00",
+  "updatedAt": "2026-12-16T17:51:45+08:00",
   "volume": 4482000
  },
  "US-NVDA": {
@@ -612,7 +612,7 @@
   "prevClose": 127.53,
   "src": "Yahoo",
   "sym": "NVDA",
-  "updatedAt": "2026-12-16T11:46:32+08:00",
+  "updatedAt": "2026-12-16T17:51:45+08:00",
   "volume": 213261600
  },
  "US-ONDS": {
@@ -626,7 +626,7 @@
   "prevClose": 4.0,
   "src": "Yahoo",
   "sym": "ONDS",
-  "updatedAt": "2026-12-16T11:46:32+08:00",
+  "updatedAt": "2026-12-16T17:51:45+08:00",
   "volume": 37703600
  },
  "US-PFE": {
@@ -640,7 +640,7 @@
   "prevClose": 27.82,
   "src": "Yahoo",
   "sym": "PFE",
-  "updatedAt": "2026-12-16T11:46:32+08:00",
+  "updatedAt": "2026-12-16T17:51:45+08:00",
   "volume": 42673600
  },
  "US-QQQ": {
@@ -654,7 +654,7 @@
   "prevClose": 640.57,
   "src": "Yahoo",
   "sym": "QQQ",
-  "updatedAt": "2026-12-16T11:46:32+08:00",
+  "updatedAt": "2026-12-16T17:51:45+08:00",
   "volume": 38952900
  },
  "US-QQQM": {
@@ -668,7 +668,7 @@
   "prevClose": 263.72,
   "src": "Yahoo",
   "sym": "QQQM",
-  "updatedAt": "2026-12-16T11:46:32+08:00",
+  "updatedAt": "2026-12-16T17:51:45+08:00",
   "volume": 3920500
  },
  "US-RCAT": {
@@ -682,7 +682,7 @@
   "prevClose": 2.09,
   "src": "Yahoo",
   "sym": "RCAT",
-  "updatedAt": "2026-12-16T11:46:32+08:00",
+  "updatedAt": "2026-12-16T17:51:45+08:00",
   "volume": 5266500
  },
  "US-RTX": {
@@ -696,7 +696,7 @@
   "prevClose": 206.04,
   "src": "Yahoo",
   "sym": "RTX",
-  "updatedAt": "2026-12-16T11:46:32+08:00",
+  "updatedAt": "2026-12-16T17:51:45+08:00",
   "volume": 4448900
  },
  "US-WFC": {
@@ -710,7 +710,7 @@
   "prevClose": 75.61,
   "src": "Yahoo",
   "sym": "WFC",
-  "updatedAt": "2026-12-16T11:46:32+08:00",
+  "updatedAt": "2026-12-16T17:51:45+08:00",
   "volume": 17790600
  },
  "US-WM": {
@@ -724,7 +724,7 @@
   "prevClose": 240.53,
   "src": "Yahoo",
   "sym": "WM",
-  "updatedAt": "2026-12-16T11:46:32+08:00",
+  "updatedAt": "2026-12-16T17:51:45+08:00",
   "volume": 1497600
  }
 }
